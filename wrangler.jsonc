@@ -1,0 +1,7 @@
+{
+  "name": "late-forest-b3f5",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "build": { "command": "mkdir -p public && cp index.html manifest.webmanifest sw.js icon-192.png icon-512.png public/" },
+  "assets": { "directory": "./public" }
+}
